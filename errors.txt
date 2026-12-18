@@ -1,0 +1,4 @@
+line 4: hours must be from 1 to 12
+line 5: expected 2 values
+line 7: hours must be a whole number
+line 11: hours must be from 1 to 12
